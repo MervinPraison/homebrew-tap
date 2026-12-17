@@ -21,6 +21,7 @@ cask "praisonai" do
   app "PraisonAI.app"
 
   zap trash: [
+    "~/Library/Application Support/PraisonAI",
     "~/Library/Application Support/ai.praison.desktop",
     "~/Library/Caches/ai.praison.desktop",
     "~/Library/Preferences/ai.praison.desktop.plist",

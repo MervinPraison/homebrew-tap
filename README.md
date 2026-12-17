@@ -2,6 +2,8 @@
 
 Official Homebrew Cask tap for [PraisonAI Desktop](https://github.com/MervinPraison/PraisonAI).
 
+> `Casks/praisonai.rb` is automatically updated by `.github/workflows/desktop-release.yml` in `MervinPraison/PraisonAI` on every stable release.
+
 ## Install
 
 ```bash
