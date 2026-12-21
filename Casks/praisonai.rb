@@ -1,9 +1,9 @@
 cask "praisonai" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "4.9.10"
-  sha256 arm:   "f34aeac05c47d1e24ef873af47263a9e2783e7898fdb7cd928309e89a42bd919",
-         intel: "1e2574816572a72a0b1355dd883c322fcdf97fe6be7a7053f9a779a6ebe0414d"
+  version "4.9.11"
+  sha256 arm:   "7319590ebd15c659669f14dd1c58b3ef4dd103d83be7a39e85441991e9ecb174",
+         intel: "0152bff064f401fa6a0a5eca31354ebe8bedefa30f1044c097904b9b64d0b88c"
 
   url "https://github.com/MervinPraison/PraisonAI/releases/download/v#{version}/PraisonAI-v#{version}-macos-#{arch}.dmg"
   name "PraisonAI"
@@ -16,7 +16,7 @@ cask "praisonai" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "PraisonAI.app"
   binary "#{appdir}/PraisonAI.app/Contents/MacOS/praisonai-desktop"
