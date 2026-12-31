@@ -1,9 +1,9 @@
 cask "praisonai" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "4.13.0"
-  sha256 arm:   "70ef446d88c91048e27f126dadb941c74421cce60a840ac225013a4e5912a761",
-         intel: "eab11a5902c7a2294da20cbea23db31ee0967e6295382c28bf12269bb605784b"
+  version "4.14.0"
+  sha256 arm:   "cce52dbe38dfd07508c92cc4ab55a7f9ecde3143dbd47d67d41c9864b64aceae",
+         intel: "4548fd96acecd7e26c59a3b97f8461c768f9ccef04a2da17d7863bc409dd2282"
 
   url "https://github.com/MervinPraison/PraisonAI/releases/download/v#{version}/PraisonAI-v#{version}-macos-#{arch}.dmg"
   name "PraisonAI"
